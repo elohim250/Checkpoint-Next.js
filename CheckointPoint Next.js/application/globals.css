@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+ 
+/* Tokens du design system — Tailwind génère les classes correspondantes :
+   bg-mist, text-ink, border-rule, text-accent, font-display... */
+@theme {
+  --color-ink: #14171a;
+  --color-muted: #6f7570;
+  --color-rule: #e3e5e0;
+  --color-mist: #f3f4f1;
+  --color-accent: #1f4d3a;
+ 
+  --font-display: var(--font-bricolage), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+}
+ 
+body {
+  color: var(--color-ink);
+  background: #fff;
+}
+ 
